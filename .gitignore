@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+# run output - contains personal data (paths, GPS, names)
+manifest.json
+report.txt
+state.jsonl
+errors.log
+*.log
+takeout-work/
+work/

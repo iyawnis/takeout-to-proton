@@ -108,3 +108,7 @@ python3 -I $TOOLS/apply.py cleanup --manifest $WORK/manifest.json --out ~/takeou
   file in that folder as a large Takeout video. Check its dry-run output before using `--run`.
 - **Run Python with `-I`:** the exported files are untrusted input, and `-I` stops
   Python loading modules from the current folder.
+
+## License
+
+Public domain ([The Unlicense](LICENSE)): use, copy, modify and redistribute freely, no credit needed.
